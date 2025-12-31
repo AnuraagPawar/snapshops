@@ -1,0 +1,186 @@
+.checkout-page {
+    background-color: white;
+    min-height: 100vh;
+}
+
+.checkout-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: linear-gradient(to bottom, #fff, #f3f3f3);
+    border-bottom: 1px solid #ddd;
+}
+
+.checkout-logo .snapshop-logo-text {
+    color: black;
+    font-size: 28px;
+}
+
+.checkout-logo .snapshop-domain {
+    color: black;
+}
+
+.checkout-title {
+    font-size: 24px;
+    font-weight: 400;
+    color: #333;
+}
+
+.checkout-secure {
+    font-size: 24px;
+    color: #999;
+}
+
+.checkout-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    gap: 30px;
+}
+
+.checkout-main {
+    flex: 1;
+}
+
+.checkout-step {
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.step-header {
+    padding: 10px 15px;
+    background: #f3f3f3;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.checkout-step.active .step-header {
+    background: #f3f3f3;
+    border-bottom: 1px solid #ddd;
+}
+
+.step-number {
+    font-weight: 700;
+    font-size: 18px;
+    color: #111;
+}
+
+.step-header h3 {
+    font-size: 18px;
+    color: #111;
+    margin: 0;
+}
+
+.step-content {
+    padding: 20px;
+    background: white;
+}
+
+.address-card {
+    border: 1px solid #e77600;
+    background: #fcf5ee;
+    padding: 15px;
+    border-radius: 4px;
+    width: fit-content;
+}
+
+.use-address-btn,
+.use-payment-btn {
+    margin-top: 20px;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.payment-option:hover {
+    background: #f7f7f7;
+}
+
+.review-item {
+    display: flex;
+    gap: 20px;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.review-img {
+    width: 80px;
+    height: 80px;
+    background: #f7f7f7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+}
+
+.review-details h4 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+/* Sidebar */
+.checkout-sidebar {
+    width: 300px;
+}
+
+.order-summary {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 20px;
+    background: white;
+    position: sticky;
+    top: 20px;
+}
+
+.summary-terms {
+    font-size: 11px;
+    color: #555;
+    margin: 10px 0;
+    text-align: center;
+}
+
+.summary-divider {
+    height: 1px;
+    background: #ddd;
+    margin: 15px 0;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+    font-size: 13px;
+}
+
+.summary-row.total {
+    font-size: 18px;
+    font-weight: 700;
+    color: #B12704;
+}
+
+@media (max-width: 768px) {
+    .checkout-container {
+        flex-direction: column;
+    }
+
+    .checkout-sidebar {
+        width: 100%;
+        order: -1;
+    }
+}

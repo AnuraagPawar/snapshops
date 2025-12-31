@@ -1,0 +1,89 @@
+.deal-carousel-container {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 1500px;
+}
+
+.deal-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.deal-header h3 {
+    font-size: 21px;
+    margin-right: 15px;
+    color: #0F1111;
+}
+
+.see-all-link {
+    text-decoration: none;
+    color: #007185;
+    font-size: 14px;
+}
+
+.see-all-link:hover {
+    text-decoration: underline;
+    color: #c7511f;
+}
+
+.deal-list {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding-bottom: 15px;
+}
+
+.deal-list::-webkit-scrollbar {
+    height: 6px;
+}
+
+.deal-list::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 3px;
+}
+
+.deal-card {
+    min-width: 200px;
+    max-width: 200px;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+}
+
+.deal-image-placeholder {
+    height: 200px;
+    background-color: #f7f7f7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.deal-image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.deal-badge {
+    background-color: #CC0C39;
+    color: white;
+    padding: 4px 6px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 2px;
+    margin-right: 5px;
+}
+
+.deal-name {
+    font-size: 13px;
+    color: #0F1111;
+    display: block;
+    margin-top: 5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

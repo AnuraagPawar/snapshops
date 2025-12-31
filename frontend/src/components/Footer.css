@@ -1,0 +1,112 @@
+.snapshop-footer {
+    background-color: #232F3E;
+    color: #DDD;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    margin-top: 30px;
+}
+
+.footer-back-to-top {
+    background-color: #37475A;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.footer-back-to-top:hover {
+    background-color: #485769;
+}
+
+.footer-links-container {
+    background-color: #232F3E;
+    padding: 40px 0;
+    border-bottom: 1px solid #3a4553;
+}
+
+.footer-links-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.footer-col h3 {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+    color: #DDD;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.footer-col ul li a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    background-color: #131A22;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.footer-logo {
+    margin-bottom: 15px;
+}
+
+.snapshop-logo-text {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    letter-spacing: -1px;
+}
+
+.footer-countries {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 12px;
+    color: #CCC;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.footer-countries span {
+    cursor: pointer;
+}
+
+.footer-countries span:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .footer-links-content {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-links-content {
+        grid-template-columns: 1fr;
+    }
+}

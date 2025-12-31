@@ -1,0 +1,13 @@
+.home-page {
+    background-color: #eaeded;
+    min-height: 100vh;
+    padding-bottom: 40px;
+}
+
+.home-content {
+    max-width: 1500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
